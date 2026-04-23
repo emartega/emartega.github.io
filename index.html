@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Emartega</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Georgia', serif;
+    background:black;
+    color:white;
+}
+
+.hero{
+    height:100vh;
+    background: url('foto.jpg') center/cover no-repeat;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.55);
+}
+
+.nombre{
+    position:absolute;
+    bottom:80px;
+    left:50px;
+    font-size:60px;
+}
+
+.link{
+    position:absolute;
+    bottom:40px;
+    left:50px;
+    font-size:18px;
+}
+
+.menu{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:28px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <div class="overlay"></div>
+    <div class="menu">☰</div>
+
+    <div class="nombre">Emartega</div>
+    <div class="link">www.emartega.com</div>
+</div>
+
+</body>
+</html>
